@@ -7,7 +7,7 @@ An end-to-end analysis of a Buy Now Pay Later (BNPL) customer dataset, looking a
 
 **Bad rate** = Late or Missed transactions ÷ All transactions. In this data, Late means a delay of 7 to 89 days and Missed means 90 days or more.
 
-![Dashboard](dashboard.png)
+![Dashboard](BNPL_dashboard.png)
 
 ## Process
 
